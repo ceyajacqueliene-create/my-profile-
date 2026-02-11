@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Profil Pribadi - Freya Jacqueliene Wijaya</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="profile">
+				<!-- SVG fallback disembunyikan karena kita pakai foto default dari folder images -->
+				<svg id="avatarSVG" class="avatar" width="140" height="140" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Avatar" style="display:none;">
+					<circle cx="60" cy="60" r="58" fill="#e6eef8"/>
+					<circle cx="60" cy="44" r="22" fill="#a3c0e8"/>
+					<path d="M20 98c0-22 18-40 40-40s40 18 40 40" fill="#c9ddf5"/>
+				</svg>
+				<!-- gunakan file di folder images sebagai foto profil default -->
+				<img id="avatarImage" class="avatar" alt="Foto profil" src="images/9aa3df32-2603-4869-b58b-983384daa27f.jpg" style="display:block;" />
+
+				<div class="profile-text">
+					<h1>Freya Jacqueliene Wijaya</h1>
+					<p class="role">pelajar / Posisi : general managera,Make up artist</p>
+					<p class="location">Kota:surabaya, Negara:indonesia • ceyajacqueliene@gmail.com</p>
+				</div>
+			</div>
+
+			<button id="themeToggle" class="btn small" aria-label="Toggle tema"></button>
+		</div>
+	</header>
+
+	<main class="container">
+		<section id="about" class="card">
+			<h2>Tentang Saya</h2>
+			<p>Singkatkan paragraf ini dengan ringkasan pengalaman, keahlian, dan tujuan karier Anda. Tuliskan 2–3 kalimat yang informatif.</p>
+		</section>
+
+		<section id="skills" class="card">
+			<h2>Keterampilan</h2>
+			<ul class="skills">
+				<li><span>Make up artist</span><progress value="90" max="100"></progress></li>
+			</ul>
+		</section>
+
+		<section id="projects" class="card">
+			<h2>Proyek</h2>
+			<div class="grid">
+				<article class="project">
+					<h3>Proyek A</h3>
+					<p>pernah mengerjakan rias pengantin untuk acara pernikahan,kepresidenan,dan acara lainnya.</p>
+				</article>
+				<article class="project">
+					<h3>Proyek B</h3>
+					<p>Contoh proyek lain atau portofolio singkat.</p>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; <span id="year"></span> Nama Anda — dibuat dengan sederhana.</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>

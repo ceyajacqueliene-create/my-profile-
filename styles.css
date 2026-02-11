@@ -1,0 +1,67 @@
+:root{
+	--bg:#000000; /* changed: black background */
+	--card:#0b0b0b; /* changed: slightly lighter card */
+	--text:#ffffff; /* changed: white text for readability */
+	--muted:#9fb5d0;
+	--accent:#2b7be4;
+}
+[data-theme="dark"]{
+	--bg:#071021;
+	--card:#0b1a2a;
+	--text:#e6f0fb;
+	--muted:#9fb5d0;
+	--accent:#58a6ff;
+}
+*{box-sizing:border-box}
+body{
+	margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+	background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;
+}
+.container{max-width:900px;margin:0 auto;padding:1rem}
+.site-header{border-bottom:1px solid rgba(0,0,0,0.06);padding:1rem 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.profile{display:flex;align-items:center;gap:1rem}
+.avatar{
+	width:140px;
+	height:140px;
+	border-radius:50%;
+	flex-shrink:0;
+	overflow:hidden;
+	display:block;
+	object-fit:cover;
+	border:3px solid rgba(0,0,0,0.08);
+	box-shadow:0 6px 18px rgba(2,6,23,0.06);
+	background-color:var(--card);
+}
+[data-theme="dark"] .avatar{
+	border-color:rgba(255,255,255,0.06);
+	box-shadow:0 6px 18px rgba(0,0,0,0.6);
+}
+.profile-text h1{margin:.1rem 0;font-size:1.4rem}
+.role{margin:0;color:var(--muted)}
+.location{margin:0;font-size:.9rem;color:var(--muted)}
+
+.btn{background:var(--accent);color:white;border:none;padding:.5rem .8rem;border-radius:6px;cursor:pointer}
+.btn.small{padding:.4rem .6rem;font-size:.9rem}
+
+main{padding:1rem 0}
+.card{background:var(--card);padding:1rem;border-radius:10px;margin-bottom:1rem;box-shadow:0 1px 2px rgba(2,6,23,0.04)}
+.skills{list-style:none;padding:0;margin:0}
+.skills li{display:flex;align-items:center;gap:.75rem;margin:.6rem 0}
+.skills progress{flex:1;height:12px;border-radius:6px;overflow:hidden}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.project{background:linear-gradient(180deg,rgba(0,0,0,0.02),transparent);padding:.75rem;border-radius:8px}
+
+label{display:block;margin:.6rem 0;color:var(--text);font-size:.95rem}
+input[type="text"],input[type="email"],textarea{
+	width:100%;padding:.5rem;border:1px solid rgba(0,0,0,0.08);border-radius:6px;background:transparent;color:var(--text)
+}
+input:focus,textarea:focus{outline:2px solid rgba(43,123,228,0.15);border-color:var(--accent)}
+.muted{color:var(--muted);font-size:.9rem;margin-top:.5rem}
+
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted);font-size:.95rem}
+
+@media (max-width:600px){
+	.header-inner{flex-direction:column;align-items:flex-start}
+	.profile-text h1{font-size:1.1rem}
+}
